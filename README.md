@@ -1,3 +1,5 @@
+
+
 # Elessar theme
 Theme based on [Gitster](https://github.com/shashankmehta/dotfiles/blob/master/thesetup/zsh/.oh-my-zsh/custom/themes/gitster.zsh-theme).
 
@@ -30,7 +32,7 @@ turn your favorite prompt into a multi-line one. Just by switching
 `local multiline=false` into `local multiline=true`.
 
 **Directory first:**
-With `local directoryFirst=false` in config file, you can change the prompt's elements position to be like [rubbyrussel](https://github.com/ohmyzsh/ohmyzsh/wiki/Themes#robbyrussell) theme. For this porpose, just switch `local directoryFirst=false` into `local directoryFirst=true`
+With `local directoryFirst=false` in config file, you can change the prompt's elements position to be like [robbyrussell](https://github.com/ohmyzsh/ohmyzsh/wiki/Themes#robbyrussell) theme. For this porpose, just switch `local directoryFirst=false` into `local directoryFirst=true`
 
 ## Contribute
 Feel free to send a [PR](https://github.com/fjpalacios/elessar-theme/pulls) to improve this theme!
